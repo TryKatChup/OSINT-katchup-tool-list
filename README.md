@@ -16,6 +16,10 @@ Holehe checks if an email is attached to an account on sites like twitter, insta
 ### [Sherlock](https://github.com/sherlock-project/sherlock)
 Search people by username across a huge list of websites.
 ### [Nexfil](https://github.com/thewhiteh4t/nexfil)
+
+### [UserSearch](https://usersearch.com/)
+Research usernames, email addresses and phone numbers using integrated public and premium data sources in one platform. Some username searches need no account; full access requires an account and premium data is paid.
+
 ## GitHub
 ### [Shhgit](https://github.com/eth0izzle/shhgit)
 Shhgit helps secure forward-thinking development, operations, and security teams by finding secrets across their code before it leads to a security breach.
